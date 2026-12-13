@@ -3,7 +3,7 @@ import type { Votes, VoteType } from "@/types/votes";
 import styles from "./App.module.css";
 import { CafeInfo } from "@/components/CafeInfo/CafeInfo";
 import { VoteOptions } from "@/components/VoteOptions/VoteOptions";
-import { VoteStats } from "@/components/VoteStats/VoteStatus";
+import { VoteStats } from "@/components/VoteStats/VoteStats";
 import { Notification } from "@/components/Notification/Notification";
 
 
