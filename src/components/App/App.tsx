@@ -42,8 +42,7 @@ export function App() {
         <VoteOptions
         onVote={addVote}
         onReset={resetVotes}
-        canReset={true}
-        />
+       canReset={totalVotes > 0}        />
         {totalVotes > 0 ? (
         <VoteStats
           votes={votes}
